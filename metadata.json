@@ -1,0 +1,6 @@
+{
+  "name": "نار الظل",
+  "description": "لعبة شوتر وتصويب تكتيكية بأزرار هاتف فائقة الاستجابة مع أنميشن الجري والإطلاق والموت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
